@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Regístrate</title>
+  <link rel="stylesheet" href="../css/login.css">
+  <link rel="icon" href="../images/IconLogo.png">
+
+</head>
+<body>
+  <div class="login-container">
+
+    <h2>Regístrate</h2>
+
+    <form>
+      <input type="name" placeholder="Nombre completo" required>  
+
+      <input type="text" placeholder="Correo" required>
+
+      <input type="password" placeholder="Contraseña" required>
+
+      <label for="ubicacion">Selecciona una ubicación:</label>
+      <select name="ubicacion" id="ubicacion" required>
+        <option value="" disabled selected>Elige tu ubicación</option>
+        <option value="izucar">Izúcar de Matamoros</option>
+        <option value="atlixco">Atlixco</option>
+        <option value="tepeojuma">Tepeojuma</option>
+      </select>
+
+      <button type="submit">Ingresa</button>
+
+    </form>
+
+    <div class="extra">
+
+      <p>¿Ya tienes cuenta?<a href="./login.html">Inicia Sesión</a></p>
+
+
+    </div>
+
+  </div>
+  <script src="./auth.js"></script>
+</body>
+</html>

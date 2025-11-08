@@ -1,0 +1,122 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: url('../images/denuncia.jpeg') center/cover no-repeat;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(6px);
+  border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+header .logo {
+  position: absolute;
+  left: 30px;
+}
+
+header img {
+  width: 50px;
+}
+
+h1 {
+  font-size: 28px;
+  color: white;
+}
+
+.filtros {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 60px;
+  color: white;
+}
+
+.filtros select {
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+  background-color: rgba(255,255,255,0.8);
+  font-size: 14px;
+}
+
+.lista-denuncias {
+  width: 85%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.denuncia {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 12px;
+  overflow: hidden;
+  padding: 10px 20px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.denuncia img {
+  width: 180px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.denuncia .contenido {
+  flex: 1;
+  padding: 0 20px;
+}
+
+.denuncia .contenido h2 {
+  margin: 0 0 10px 0;
+  color: #000;
+}
+
+.denuncia .contenido p {
+  font-size: 14px;
+  color: #333;
+}
+
+.estado {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-weight: bold;
+}
+
+.estado span {
+  margin-bottom: 10px;
+}
+
+.iconos span {
+  display: inline-block;
+  margin: 3px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* Colores por estado */
+.estado.resuelta span {
+  color: #28a745;
+}
+
+.estado.pendiente span {
+  color: #8e8e8e;
+}
+
+.estado.proceso span {
+  color: #f39c12;
+}
+
+.estado.recibida span {
+  color: #007bff;
+}

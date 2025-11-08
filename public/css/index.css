@@ -1,0 +1,182 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+body {
+  color: #333;
+  line-height: 1.6;
+}
+
+header,
+section {
+  padding: 60px 10%;
+}
+
+/* Sección 1: Denuncia */
+.hero {
+  background: url("../images/index.jpg") center/cover
+    no-repeat;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  height: 80vh;
+}
+
+.hero-content {
+  max-width: 750px;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.acciones {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.acciones p {
+  font-weight: 600;
+}
+
+.acciones button {
+  margin-top: 10px;
+  background-color: #0056b3;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.acciones button:hover {
+  background-color: #00418a;
+}
+
+/* Sección 2: Sobre Nosotros */
+.sobre-nosotros {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.sobre-nosotros-texto {
+  flex: 1;
+  min-width: 300px;
+}
+
+.sobre-nosotros img {
+  width: 400px;
+  max-width: 100%;
+  height: 250px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 10px;
+}
+
+.sobre-nosotros h2 {
+  color: #0056b3;
+  margin-bottom: 15px;
+}
+
+/* Sección 3: Carrusel */
+.carrusel {
+  text-align: center;
+  background-color: #f8f9fa;
+  padding: 60px 0;
+}
+
+.carrusel h2 {
+  margin-bottom: 30px;
+}
+
+.cards-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  overflow: hidden;
+  text-align: left;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+.card-content h3 {
+  color: #0056b3;
+  margin-bottom: 8px;
+}
+
+.card-content p {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Sección 4: Footer */
+footer {
+  background-color: #002b5b;
+  color: white;
+  text-align: center;
+  padding: 40px 10%;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.footer-top div {
+  flex: 1;
+  min-width: 250px;
+}
+
+.footer-top h2 {
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.social-icons a {
+  color: white;
+  margin: 0 10px;
+  font-size: 1.4rem;
+  text-decoration: none;
+}
+
+.social-icons a:hover {
+  color: #00aaff;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  padding-top: 15px;
+  font-size: 0.9rem;
+}

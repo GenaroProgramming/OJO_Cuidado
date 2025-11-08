@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mis Denuncias</title>
+  <link rel="stylesheet" href="../css/misdenuncias.css" />
+  <link rel="icon" href="../images/IconLogo.png" />
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="../images/IconLogo.png" alt="logo" />
+    </div>
+    <h1>Mis Denuncias</h1>
+  </header>
+
+  <div class="filtros">
+    <div class="filtro-estado">
+      <label for="estado">Estado:</label>
+      <select id="estado">
+        <option value="todos">Todos</option>
+        <option value="pendiente">Pendiente</option>
+        <option value="recibida">Recibida</option>
+        <option value="proceso">En Proceso</option>
+        <option value="resuelta">Resuelta</option>
+      </select>
+    </div>
+
+    <div class="filtro-relevancia">
+      <label for="relevancia">Relevancia:</label>
+      <select id="relevancia">
+        <option value="alta">Alta</option>
+        <option value="media">Media</option>
+        <option value="baja">Baja</option>
+      </select>
+    </div>
+  </div>
+
+  <main class="lista-denuncias">
+    <!-- Tarjeta 1 -->
+    <div class="denuncia">
+      <img src="../images/bache.jpg" alt="imagen denuncia" />
+      <div class="contenido">
+        <h2>Título</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam,
+          eligendi. Lorem ipsum dolor sit amet consectetur.
+        </p>
+      </div>
+      <div class="estado resuelta">
+        <span>Resuelta</span>
+        <div class="iconos">
+          <span>❤️</span>
+          <span>💬</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tarjeta 2 -->
+    <div class="denuncia pendiente">
+      <img src="../images/bache.jpg" alt="imagen denuncia" />
+      <div class="contenido">
+        <h2>Título</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam,
+          eligendi.
+        </p>
+      </div>
+      <div class="estado pendiente">
+        <span>Pendiente</span>
+        <div class="iconos">
+          <span>❤️</span>
+          <span>💬</span>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>

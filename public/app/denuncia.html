@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Denuncia</title>
+    <link rel="stylesheet" href="../css/denuncia.css" />
+    <link rel="icon" href="../images/IconLogo.png" />
+  </head>
+
+  <body>
+    <div class="logo">
+      <img src="../images/IconLogo.png" alt="logo" />
+    </div>
+
+    <div class="denuncia-container">
+      <h2>Denuncia</h2>
+
+      <form>
+        <div class="row">
+          <div class="input-group">
+            <label for="categoria">Categoría</label>
+            <select id="categoria" required>
+              <option value="bache">Bache</option>
+              <option value="alumbrado">Falla de Alumbrado</option>
+              <option value="basura">Basura</option>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <label for="tipo">Tipo de Denuncia</label>
+            <select id="tipo" required>
+              <option value="privada">Privada</option>
+              <option value="publica">Pública</option>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <label for="municipio">Municipio</label>
+            <select id="municipio" required>
+              <option value="izucar">Izúcar de Matamoros</option>
+              <option value="atlixco">Atlixco</option>
+              <option value="tepeojuma">Tepeojuma</option>
+            </select>
+          </div>
+        </div>
+
+        <label for="titulo">Título</label>
+        <input type="text" id="titulo" placeholder="Título de la denuncia" required />
+
+        <label for="descripcion">Descripción</label>
+        <textarea id="descripcion" rows="4" placeholder="Describe brevemente la situación..." required></textarea>
+
+        <div class="media-section">
+          <div class="imagenes">
+            <h3>Añadir Imágenes</h3>
+            <div class="upload-box">
+              <p>Arrastra y suelta tu archivo aquí, o</p>
+              <input type="file" id="imagenes" multiple />
+            </div>
+          </div>
+
+          <div class="mapa">
+            <h3>Ubicación Aproximada</h3>
+            <img src="../images/mapa-ejemplo.png" alt="Mapa de ubicación" />
+          </div>
+        </div>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>

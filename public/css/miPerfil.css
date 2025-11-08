@@ -1,0 +1,159 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f5f7;
+  background: url('../images/faroApagado.jpg') no-repeat center center/cover;
+}
+
+/* Contenedor principal */
+.perfil-container {
+  display: flex;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 950px;
+  height: 550px;
+}
+
+/* Lado izquierdo */
+.perfil-izquierda {
+  flex: 1;
+  background: #fafafa;
+  border-right: 2px solid #eee;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 20px;
+}
+
+/* Foto de perfil circular */
+.foto-perfil {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  border: 3px dashed #bbb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f0f0f0;
+  overflow: hidden;
+}
+
+.upload-area {
+  text-align: center;
+}
+
+.upload-area p {
+  font-size: 14px;
+  color: #666;
+}
+
+.btn-subir {
+  display: inline-block;
+  margin-top: 10px;
+  background: #667eea;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.upload-area input[type="file"] {
+  display: none;
+}
+
+/* Actividad */
+.actividad {
+  text-align: center;
+  width: 100%;
+}
+
+.actividad h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.actividad-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 40px;
+  font-size: 16px;
+}
+
+/* Lado derecho */
+.perfil-derecha {
+  flex: 2;
+  padding: 40px 60px;
+}
+
+.perfil-derecha h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+}
+
+form label {
+  font-weight: 600;
+  display: block;
+  margin-top: 10px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  margin-top: 4px;
+}
+
+.fila {
+  display: flex;
+  gap: 20px;
+}
+
+.fila > div {
+  flex: 1;
+}
+
+/* Botones */
+.botones {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+button {
+  padding: 10px 25px;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.guardar {
+  background: #667eea;
+  color: white;
+}
+
+.cancelar {
+  background: #ccc;
+}
+
+.guardar:hover {
+  background: #5563c1;
+}
+
+.cancelar:hover {
+  background: #b0b0b0;
+}
